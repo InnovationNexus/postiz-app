@@ -71,6 +71,7 @@ export class LinkedinProvider extends SocialAbstract implements SocialProvider {
   scopes = [...LINKEDIN_PERSONAL_SCOPES];
   override maxConcurrentJob = 8; // LinkedIn limits are daily budgets
   refreshWait = true;
+  refreshRepeat = true;
   editor = 'normal' as const;
   dto = LinkedinDto;
   maxLength() {

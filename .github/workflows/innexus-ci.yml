@@ -20,7 +20,7 @@ permissions:
 
 env:
   IMAGE: ghcr.io/innovationnexus/postiz-app
-  UPSTREAM_TAG: v2.25.3
+  UPSTREAM_TAG: v2.26.0
 
 jobs:
   unit-tests:
