@@ -1,6 +1,6 @@
 # InnovationNexus fork of postiz-app
 
-Default branch `innexus/main` = upstream tag **v2.25.3** plus the patches below.
+Default branch `innexus/main` = upstream tag **v2.26.0** plus the patches below.
 Image: `ghcr.io/innovationnexus/postiz-app:<commit sha>`, built by
 `.github/workflows/innexus-ci.yml` on every merge to `innexus/main`.
 Deployed by `InnovationNexus/infra`, `apps/postiz/postiz.yaml`.
